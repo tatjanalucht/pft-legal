@@ -1,0 +1,8 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<p>Redirecting to your local backend…</p>
+<script>
+  // Forward the bank's response (code, state) to the local backend.
+  location.replace("http://localhost:8000/callback" + location.search);
+</script>
